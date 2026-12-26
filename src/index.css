@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --crimson: #e50914;
+    --crimson-bright: #ff1e2d;
+    --crimson-dark: #99040b;
+    --obsidian: #050507;
+    --charcoal: #0c0c10;
+    --surface: #13131a;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: #050507;
+    color: #ffffff;
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    font-family: 'Cairo', 'Space Grotesk', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: #050507;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Anton', 'Oswald', Impact, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+html[dir="rtl"] .font-display {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.font-condensed {
+  font-family: 'Oswald', sans-serif;
+}
+
+html[dir="rtl"] .font-condensed {
+  font-family: 'Cairo', sans-serif;
+}
+
+/* Custom Crimson Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e50914, #7a0007);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff1e2d;
+}
+
+/* Crimson Text Glow */
+.text-glow {
+  text-shadow: 0 0 28px rgba(229, 9, 20, 0.55), 0 0 60px rgba(229, 9, 20, 0.25);
+}
+
+/* Aggressive Slash Accent Clip */
+.clip-slash {
+  clip-path: polygon(0 0, 100% 0, 94% 100%, 0% 100%);
+}
+
+.clip-card {
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+
+/* Animated Marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle Grid Background */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Glass Card */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(20, 20, 27, 0.85), rgba(10, 10, 14, 0.92));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-crimson {
+  background: linear-gradient(145deg, rgba(229, 9, 20, 0.14), rgba(12, 12, 16, 0.92));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+}
+
+/* Pulse Ring */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.6);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 18px rgba(229, 9, 20, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(229, 9, 20, 0);
+  }
+}
+
+.animate-pulse-crimson {
+  animation: pulse-ring 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
