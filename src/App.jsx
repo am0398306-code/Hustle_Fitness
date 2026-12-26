@@ -212,7 +212,7 @@ export default function App() {
                 <div className="relative rounded-3xl p-[2px] bg-gradient-to-br from-[#ff1e2d] via-white/15 to-[#E50914]/30 shadow-[0_24px_80px_rgba(229,9,20,0.32)]">
                   <div className="relative rounded-[22px] overflow-hidden bg-[#0a0a0e]">
                     <img
-                      src="/images/trainer-hero.jpeg"
+                      src="./images/trainer-hero.jpeg"
                       alt="Hustle Fitness Head Coach"
                       className="w-full aspect-[4/4.4] object-cover object-top"
                     />
@@ -395,7 +395,7 @@ export default function App() {
                 <div className="relative rounded-3xl p-[2px] bg-gradient-to-tr from-[#E50914] via-white/10 to-[#ff2a36]">
                   <div className="relative rounded-[22px] overflow-hidden bg-black">
                     <img
-                      src="/images/trainer-back.jpeg"
+                      src="./images/trainer-back.jpeg"
                       alt="Hustle Fitness Coach Physique"
                       className="w-full aspect-[3/4.1] object-cover"
                     />
