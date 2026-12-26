@@ -53,7 +53,7 @@ export const CONTENT = {
       items: [
         {
           id: 't1',
-          image: '/images/transform-1.jpeg',
+          image: './images/transform-1.jpeg',
           duration: '6 MONTHS',
           category: 'Lean Muscle Gain',
           title: 'Skinny to Athletic Frame',
@@ -62,7 +62,7 @@ export const CONTENT = {
         },
         {
           id: 't2',
-          image: '/images/transform-2.jpeg',
+          image: './images/transform-2.jpeg',
           duration: '6 MONTHS',
           category: 'Body Recomposition',
           title: 'Fat Loss & Sculpted Chest',
@@ -71,7 +71,7 @@ export const CONTENT = {
         },
         {
           id: 't3',
-          image: '/images/transform-3.jpeg',
+          image: './images/transform-3.jpeg',
           duration: '1 MONTH',
           category: 'Rapid Conditioning',
           title: 'Back Width & 3D Definition',
@@ -313,7 +313,7 @@ export const CONTENT = {
       items: [
         {
           id: 't1',
-          image: '/images/transform-1.jpeg',
+          image: './images/transform-1.jpeg',
           duration: '6 شهور',
           category: 'ضخامة عضلية صافية',
           title: 'من نحافة لجسم رياضي متناسق',
@@ -322,7 +322,7 @@ export const CONTENT = {
         },
         {
           id: 't2',
-          image: '/images/transform-2.jpeg',
+          image: './images/transform-2.jpeg',
           duration: '6 شهور',
           category: 'تنشيف وإعادة تشكيل الجسم',
           title: 'حرق دهون ونحت عضلي',
@@ -331,7 +331,7 @@ export const CONTENT = {
         },
         {
           id: 't3',
-          image: '/images/transform-3.jpeg',
+          image: './images/transform-3.jpeg',
           duration: 'شهر واحد',
           category: 'تنشيف وتفاصيل سريعة',
           title: 'عرض وتفاصيل عضلات الظهر',
