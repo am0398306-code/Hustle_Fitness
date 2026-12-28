@@ -21,12 +21,13 @@ export default function ApplicationModal({ isOpen, onClose, t, initialPlan = '',
 
   const buildWhatsAppUrl = () => {
     const text = `🔥 *HUSTLE FITNESS — Coaching Application*\n\n• Name: ${name}\n• Phone: ${phone}\n• Package: ${plan}\n• Goal: ${goal}\n• Details: ${notes || 'N/A'}`
-    return `https://wa.me/201000000000?text=${encodeURIComponent(text)}`
+    return `https://wa.me/201157753782?text=${encodeURIComponent(text)}`
   }
 
   const handleSubmit = (e) => {
     e.preventDefault()
     if (!name.trim() || !phone.trim()) return
+    window.open(buildWhatsAppUrl(), '_blank', 'noopener,noreferrer')
     setSubmitted(true)
   }
 
