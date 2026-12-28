@@ -704,13 +704,15 @@ export default function App() {
                 <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
               </svg>
             </a>
-            <button
-              onClick={() => openModal()}
-              className="p-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-zinc-300 hover:text-white transition-all cursor-pointer"
+            <a
+              href="https://wa.me/201157753782?text=Hello%20Hustle%20Fitness!%20I%20want%20to%20inquire%20about%20online%20coaching."
+              target="_blank"
+              rel="noreferrer"
+              className="p-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-zinc-300 hover:text-white transition-all"
               aria-label="WhatsApp"
             >
               <MessageCircle className="w-5 h-5" />
-            </button>
+            </a>
             <a
               href="#home"
               className="p-3 rounded-xl bg-white/5 hover:bg-white/15 text-zinc-300 hover:text-white transition-all"
@@ -770,6 +772,18 @@ export default function App() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Floating Quick WhatsApp Button */}
+      <a
+        href="https://wa.me/201157753782?text=Hello%20Hustle%20Fitness!%20I%20want%20to%20start%20my%20transformation."
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Chat on WhatsApp"
+        className="fixed bottom-5 end-5 z-40 flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow-[0_8px_30px_rgba(16,185,129,0.45)] hover:scale-105 transition-all"
+      >
+        <MessageCircle className="w-5 h-5" />
+        <span className="hidden sm:inline">WhatsApp</span>
+      </a>
 
       {/* Coaching Application Modal */}
       <ApplicationModal
